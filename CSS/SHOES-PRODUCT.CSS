@@ -1,0 +1,513 @@
+
+/* =================================
+   NOSH SHOE PRODUCT PAGE
+================================= */
+
+.product-page {
+    width: 90%;
+    max-width: 1400px;
+    margin: 40px auto 80px;
+    color: #171717;
+}
+
+
+/* BREADCRUMB */
+
+.product-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+    font-size: 12px;
+    color: #777;
+    letter-spacing: 1px;
+}
+
+.product-breadcrumb a {
+    text-decoration: none;
+    color: #777;
+    transition: 0.3s;
+}
+
+.product-breadcrumb a:hover {
+    color: #000;
+}
+
+.product-breadcrumb span:last-child {
+    color: #171717;
+    font-weight: 600;
+}
+
+
+/* MAIN PRODUCT CONTAINER */
+
+.product-container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: start;
+}
+
+
+/* =================================
+   PRODUCT GALLERY
+================================= */
+
+.product-gallery {
+    width: 100%;
+}
+
+.main-product-image {
+    width: 100%;
+    height: 570px;
+    background: linear-gradient(135deg, #f7f7f7, #ededed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.main-product-image img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    transition: 0.4s;
+}
+
+.main-product-image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* PRODUCT THUMBNAILS */
+
+.product-thumbnails {
+    display: flex;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.product-thumbnails img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    padding: 5px;
+    background-color: #f5f5f5;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-thumbnails img:hover,
+.product-thumbnails img.active {
+    border-color: #171717;
+}
+
+
+/* =================================
+   PRODUCT INFORMATION
+================================= */
+
+.product-information {
+    width: 100%;
+    padding-top: 10px;
+}
+
+.product-brand {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.product-information h1 {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+#product-category {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 22px;
+}
+
+
+/* PRICE */
+
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e5e5e5;
+    margin-bottom: 22px;
+}
+
+#product-price {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+#product-old-price {
+    font-size: 16px;
+    color: #999;
+}
+
+
+/* DESCRIPTION */
+
+#product-description {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   PRODUCT OPTIONS
+================================= */
+
+.product-option {
+    margin-bottom: 27px;
+}
+
+.product-option h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+
+/* COLOUR OPTIONS */
+
+.colour-options {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.colour-box {
+    width: 32px;
+    height: 32px;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.colour-box:hover,
+.colour-box.selected {
+    outline: 1px solid #171717;
+    outline-offset: 3px;
+}
+
+
+/* SIZE OPTIONS */
+
+.size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.size-box {
+    min-width: 48px;
+    height: 43px;
+    padding: 0 12px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.size-box:hover,
+.size-box.selected {
+    background-color: #171717;
+    color: #fff;
+    border-color: #171717;
+}
+
+
+/* =================================
+   QUANTITY SELECTOR
+================================= */
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    border: 1px solid #ddd;
+}
+
+.quantity-selector button {
+    width: 42px;
+    height: 40px;
+    border: none;
+    background: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quantity-selector button:hover {
+    background: #eee;
+}
+
+.quantity-selector span {
+    min-width: 45px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =================================
+   TOTAL PRICE
+================================= */
+
+.product-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-top: 10px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.product-total span {
+    font-size: 14px;
+    color: #666;
+}
+
+.product-total h2 {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+
+/* =================================
+   PURCHASE BUTTONS
+================================= */
+
+.product-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.product-buttons button {
+    width: 100%;
+    height: 52px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn {
+    background-color: #171717;
+    color: #fff;
+    border: 1px solid #171717;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #333;
+}
+
+.buy-now-btn {
+    background-color: #fff;
+    color: #171717;
+    border: 1px solid #171717;
+}
+
+.buy-now-btn:hover {
+    background-color: #171717;
+    color: #fff;
+}
+
+
+/* =================================
+   DELIVERY INFORMATION
+================================= */
+
+.product-delivery {
+    margin-top: 28px;
+    padding: 20px;
+    background-color: #f7f7f7;
+}
+
+.product-delivery p {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.product-delivery p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* SIZE SELECTION */
+
+#size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.size-option {
+    min-width: 48px;
+    height: 43px;
+    padding: 0 14px;
+    border: 1px solid #d5d5d5;
+    background: #fff;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.size-option:hover {
+    border-color: #171717;
+}
+
+.size-option.selected {
+    background: #171717;
+    color: #fff;
+    border-color: #171717;
+}
+
+/* QUANTITY SELECTOR */
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    width: 230px;
+    height: 52px;
+    border: 1px solid #d5d5d5;
+    margin-top: 18px;
+    padding: 0 10px;
+    gap: 10px;
+}
+
+.quantity-selector button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    color: #171717;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.quantity-selector button:hover {
+    background: #f2f2f2;
+}
+
+.quantity-selector input {
+    width: 100%;
+    min-width: 0;
+    height: 35px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #171717;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* PRODUCT OPTION HEADING */
+
+.product-option h3 {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #171717;
+    margin-bottom: 15px;
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    #size-options {
+        gap: 9px;
+    }
+
+    .size-option {
+        min-width: 43px;
+        height: 40px;
+        padding: 0 10px;
+    }
+
+    .quantity-selector {
+        width: 220px;
+    }
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .product-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .main-product-image {
+        height: 430px;
+    }
+
+    .product-information h1 {
+        font-size: 27px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .product-page {
+        width: 94%;
+        margin-top: 25px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .main-product-image {
+        height: 380px;
+    }
+
+    .product-information h1 {
+        font-size: 26px;
+    }
+
+    .product-thumbnails img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .product-total h2 {
+        font-size: 20px;
+    }
+
+}

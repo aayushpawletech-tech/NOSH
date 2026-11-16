@@ -587,6 +587,7 @@ body {
     }
 }
 
+
 /* NEW & FEATURED SECTION */
 
 .featured-section {
@@ -602,15 +603,22 @@ body {
     margin: 0 0 45px;
 }
 
+/* FEATURED CONTAINER */
+
 .featured-container {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
+    align-items: start;
+    width: 100%;
 }
+
+/* FEATURED CARDS */
 
 .featured-card {
     min-width: 0;
     text-align: center;
+    margin: 0;
 }
 
 .featured-card img {
@@ -632,6 +640,8 @@ body {
     line-height: 1.5;
 }
 
+/* FEATURED BUTTON */
+
 .featured-btn {
     display: inline-block;
     padding: 14px 30px;
@@ -647,15 +657,21 @@ body {
     background: #444;
 }
 
-/* RESPONSIVE LAYOUT */
+/* TABLET RESPONSIVE */
+
 @media (max-width: 900px) {
+
     .featured-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 30px 18px;
     }
+
 }
 
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 500px) {
+
     .featured-section {
         padding: 30px 15px 45px;
     }
@@ -666,7 +682,8 @@ body {
     }
 
     .featured-container {
-        gap: 28px 12px;
+        grid-template-columns: 1fr;
+        gap: 28px;
     }
 
     .featured-card h3 {
@@ -681,7 +698,9 @@ body {
         padding: 11px 16px;
         font-size: 12px;
     }
+
 }
+
 
 /* PERFORMANCE SECTION */
 .PERFORMANCE_FEATURE {

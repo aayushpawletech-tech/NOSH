@@ -1,0 +1,79 @@
+
+/* ORDER SUCCESS PAGE */
+
+.success-page {
+    width: 100%;
+    min-height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    color: #171717;
+}
+
+.success-container {
+    text-align: center;
+}
+
+/* SUCCESS ICON */
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    border: 2px solid #171717;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    margin: 0 auto 30px;
+}
+
+/* HEADING */
+
+.success-container h1 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.success-container p {
+    font-size: 15px;
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* CONTINUE SHOPPING */
+
+.continue-shopping {
+    display: inline-block;
+    padding: 16px 35px;
+    background: #171717;
+    color: #fff;
+    border: 1px solid #171717;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.continue-shopping:hover {
+    background: #fff;
+    color: #171717;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 550px) {
+
+    .success-container h1 {
+        font-size: 23px;
+    }
+
+    .success-container p {
+        font-size: 13px;
+    }
+}
