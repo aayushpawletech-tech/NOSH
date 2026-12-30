@@ -10,6 +10,8 @@
     <meta name="theme-color" content="#171717">
 
     <link rel="stylesheet" href="CSS/STYLE.CSS">
+
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 </head>
 <body>
     
@@ -26,6 +28,16 @@
                 </a>
             </div>
 
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
                 
@@ -77,7 +89,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -89,15 +101,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -165,27 +189,34 @@
                 <h3>Performance Running Shoes</h3>
                 <p>Lightweight. Responsive. Ready to run.</p>
                 <span>₹3,999</span>
+                </a>
             </div>
 
             <div class="product-card">
+                <a href="PRODUCT.HTML?id=cloth54">
                 <img src="IMAGES/SPORTS-TSHIRTS.png" alt="Sports T-shirt">
                 <h3>Performance T-Shirt</h3>
                 <p>Comfort that keeps you moving.</p>
                 <span>₹999</span>
+                </a>
             </div>
 
             <div class="product-card">
+                <a href="PRODUCT.HTML?id=cloth55">
                 <img src="IMAGES/SPORTS-BAG.png" alt="Sports bag">
                 <h3>Training Duffle Bag</h3>
                 <p>Carry your game everywhere.</p>
                 <span>₹1,499</span>
+                </a>
             </div>
 
             <div class="product-card">
+                <a href="PRODUCT.HTML?id=cloth56">
                 <img src="IMAGES/SPORTS-SHORT.jpg" alt="Training shorts">
                 <h3>Training Shorts</h3>
                 <p>Freedom in every movement.</p>
                 <span>₹799</span>
+                </a>
             </div>
 
         </div>
@@ -199,6 +230,8 @@
         <span>Discover sportswear made for your everyday performance.</span>
         <a href="#sports-products" class="offer-btn">EXPLORE COLLECTION</a>
     </section>
+
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 
 </body>
 </html>

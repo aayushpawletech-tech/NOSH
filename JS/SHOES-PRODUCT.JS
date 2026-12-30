@@ -142,6 +142,7 @@ if (!product) {
             updateTotal();
         });
 
+
 // BUY NOW
 document.querySelector(".buy-now-btn")
     .addEventListener("click", function () {
@@ -166,6 +167,70 @@ document.querySelector(".buy-now-btn")
             "BUY-NOW.HTML?id=" + product.id +
             "&size=" + selectedSize +
             "&quantity=" + quantityValue;
+
     });
+
+
+// ADD TO CART
+document.querySelector(".add-to-cart-btn")
+    .addEventListener("click", function () {
+
+        // CHECK SIZE
+        if (!selectedSize) {
+            alert("Please select your shoe size.");
+            return;
+        }
+
+        // CHECK PRICE
+        if (product.price === null) {
+            alert("Price is not available for this product.");
+            return;
+        }
+
+        // GET QUANTITY
+        const quantityValue = Number(quantity.value);
+
+        if (!Number.isInteger(quantityValue) || quantityValue < 1) {
+            alert("Please select a valid quantity.");
+            return;
+        }
+
+        // GET EXISTING CART
+        const cart = JSON.parse(localStorage.getItem("noshCart")) || [];
+
+        // CHECK EXISTING PRODUCT
+        const existingItem = cart.find(function (item) {
+            return item.id === product.id &&
+                   item.type === "shoe" &&
+                   item.size === selectedSize;
+        });
+
+        if (existingItem) {
+            existingItem.quantity += quantityValue;
+        } else {
+
+            // CREATE CART ITEM
+            const cartItem = {
+                id: product.id,
+                type: "shoe",
+                name: product.name,
+                category: product.category,
+                price: Number(product.price),
+                image: product.images[0],
+                size: selectedSize,
+                quantity: quantityValue
+            };
+
+            cart.push(cartItem);
+        }
+
+        // SAVE CART
+        localStorage.setItem("noshCart", JSON.stringify(cart));
+
+        alert("Product added to your cart successfully!");
+
+    });
+
+    
 
 }

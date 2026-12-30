@@ -1,0 +1,312 @@
+
+/* CLOTHING PRODUCT PAGE */
+
+.clothing-product-page {
+    width: 100%;
+    padding: 35px 5%;
+    background: #fff;
+    color: #171717;
+    box-sizing: border-box;
+}
+
+/* BREADCRUMB */
+
+.clothing-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 35px;
+    font-size: 12px;
+    color: #777;
+}
+
+.clothing-breadcrumb a {
+    text-decoration: none;
+    color: #171717;
+}
+
+.clothing-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN PRODUCT CONTAINER */
+
+.clothing-product-container {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* PRODUCT GALLERY */
+
+.clothing-product-gallery {
+    width: 100%;
+}
+
+.clothing-main-image {
+    width: 100%;
+    height: 550px;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.clothing-main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* THUMBNAILS */
+
+.clothing-product-thumbnails {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+.clothing-product-thumbnails img {
+    width: 75px;
+    height: 85px;
+    object-fit: contain;
+    background: #f5f5f5;
+    padding: 5px;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.clothing-product-thumbnails img.active {
+    border: 1px solid #171717;
+}
+
+/* PRODUCT INFORMATION */
+
+.clothing-product-information {
+    padding-top: 10px;
+}
+
+.clothing-product-brand {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.clothing-product-information h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    text-transform: uppercase;
+}
+
+#product-category {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 22px;
+}
+
+/* PRICE */
+
+.clothing-product-price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+#product-price {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+#product-old-price {
+    font-size: 17px;
+    color: #999;
+}
+
+/* DESCRIPTION */
+
+#product-description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* SIZE OPTIONS */
+
+.clothing-product-option {
+    margin-bottom: 28px;
+}
+
+.clothing-product-option h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.clothing-size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.clothing-size-options button {
+    width: 55px;
+    height: 45px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #171717;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.clothing-size-options button:hover,
+.clothing-size-options button.active {
+    background: #171717;
+    color: #fff;
+    border-color: #171717;
+}
+
+/* QUANTITY SELECTOR */
+
+.clothing-quantity-selector {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    border: 1px solid #ccc;
+    margin-bottom: 25px;
+}
+
+.clothing-quantity-selector button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.clothing-quantity-selector input {
+    width: 45px;
+    height: 40px;
+    border: none;
+    outline: none;
+    text-align: center;
+    font-size: 14px;
+    background: #fff;
+}
+
+/* TOTAL PRICE */
+
+.clothing-product-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    margin-bottom: 25px;
+}
+
+.clothing-product-total span {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.clothing-product-total h2 {
+    font-size: 23px;
+    margin: 0;
+}
+
+/* BUY NOW BUTTON */
+
+.clothing-product-buttons {
+    width: 100%;
+}
+
+.clothing-buy-now-btn {
+    width: 100%;
+    height: 52px;
+    background: #171717;
+    color: #fff;
+    border: 1px solid #171717;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clothing-buy-now-btn:hover {
+    background: #fff;
+    color: #171717;
+}
+
+/* DELIVERY DETAILS */
+
+.clothing-product-delivery {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.clothing-product-delivery p {
+    font-size: 13px;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .clothing-product-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .clothing-main-image {
+        height: 450px;
+    }
+
+    .clothing-product-information {
+        padding-top: 0;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .clothing-product-page {
+        padding: 25px 18px;
+    }
+
+    .clothing-breadcrumb {
+        font-size: 10px;
+        margin-bottom: 22px;
+    }
+
+    .clothing-main-image {
+        height: 350px;
+    }
+
+    .clothing-product-information h1 {
+        font-size: 27px;
+    }
+
+    #product-price {
+        font-size: 22px;
+    }
+
+    .clothing-product-thumbnails img {
+        width: 65px;
+        height: 75px;
+    }
+}

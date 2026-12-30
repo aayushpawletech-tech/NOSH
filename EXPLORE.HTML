@@ -10,6 +10,8 @@
     <meta name="theme-color" content="#171717">
 
     <link rel="stylesheet" href="CSS/STYLE.CSS">
+
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 </head>
 <body>
      <!-- NAVBAR -->
@@ -26,6 +28,16 @@
 
             </div>
 
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
 
@@ -77,7 +89,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -89,15 +101,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -155,6 +179,7 @@
                 <img src="/IMAGES/M1.png" alt="Men's Shoe">
                 <h4>NOSH RUNNER</h4>
                 <p>₹2,499</p>
+                </a>
             </div>
 
             <div class="men-product-card">
@@ -162,6 +187,7 @@
                 <img src="/IMAGES/M2.png" alt="Men's Shoe">
                 <h4>NOSH STREET</h4>
                 <p>₹2,799</p>
+                </a>
             </div>
 
             <div class="men-product-card">
@@ -169,6 +195,7 @@
                 <img src="/IMAGES/M3.png" alt="Men's Shoe">
                 <h4>NOSH CLASSIC</h4>
                 <p>₹2,299</p>
+                </a>
             </div>
 
             <div class="men-product-card">
@@ -176,6 +203,7 @@
                 <img src="/IMAGES/M4.png" alt="Men's Shoe">
                 <h4>NOSH SPORT</h4>
                 <p>₹2,999</p>
+                </a>
             </div>
 
         </div>
@@ -190,27 +218,35 @@
         <div class="men-product-grid">
 
             <div class="men-product-card">
+                <a href="PRODUCT.HTML?id=cloth42">
                 <img src="/IMAGES/MP1.png" alt="Men's Clothing">
                 <h4>ESSENTIAL TEE</h4>
                 <p>₹999</p>
+                </a>
             </div>
 
             <div class="men-product-card">
+                <a href="PRODUCT.HTML?id=cloth43">
                 <img src="/IMAGES/MP2.png" alt="Men's Clothing">
                 <h4>CLASSIC HOODIE</h4>
                 <p>₹1,799</p>
+                </a>
             </div>
 
             <div class="men-product-card">
+                <a href="PRODUCT.HTML?id=cloth44">
                 <img src="/IMAGES/MP3.png" alt="Men's Clothing">
                 <h4>SPORTS JACKET</h4>
                 <p>₹2,499</p>
+                </a>
             </div>
 
             <div class="men-product-card">
+                <a href="PRODUCT.HTML?id=cloth45">
                 <img src="/IMAGES/MP4.png" alt="Men's Clothing">
                 <h4>CASUAL PANTS</h4>
                 <p>₹1,499</p>
+                </a>
             </div>
 
         </div>
@@ -241,6 +277,7 @@
                 <img src="/IMAGES/W1.png" alt="Women's Shoe">
                 <h4>NOSH RUNNER</h4>
                 <p>₹2,499</p>
+                </a>
             </div>
 
             <div class="women-product-card">
@@ -248,6 +285,7 @@
                 <img src="/IMAGES/W2.png" alt="Women's Shoe">
                 <h4>NOSH STREET</h4>
                 <p>₹2,799</p>
+                </a>
             </div>
 
             <div class="women-product-card">
@@ -255,6 +293,7 @@
                 <img src="/IMAGES/W3.png" alt="Women's Shoe">
                 <h4>NOSH CLASSIC</h4>
                 <p>₹2,299</p>
+                </a>
             </div>
 
             <div class="women-product-card">
@@ -262,6 +301,7 @@
                 <img src="/IMAGES/W4.png" alt="Women's Shoe">
                 <h4>NOSH SPORT</h4>
                 <p>₹2,999</p>
+                </a>
             </div>
 
         </div>
@@ -276,27 +316,35 @@
         <div class="women-product-grid">
 
             <div class="women-product-card">
+                <a href="PRODUCT.HTML?id=cloth46">
                 <img src="/IMAGES/WP1.png" alt="Women's Clothing">
                 <h4>ESSENTIAL TEE</h4>
                 <p>₹999</p>
+                </a>
             </div>
 
             <div class="women-product-card">
+                <a href="PRODUCT.HTML?id=cloth47">
                 <img src="/IMAGES/WP2.png" alt="Women's Clothing">
                 <h4>CLASSIC HOODIE</h4>
                 <p>₹1,799</p>
+                </a>
             </div>
 
             <div class="women-product-card">
+                <a href="PRODUCT.HTML?id=cloth48">
                 <img src="/IMAGES/WP3.png" alt="Women's Clothing">
                 <h4>SPORTS JACKET</h4>
                 <p>₹2,499</p>
+                </a>
             </div>
 
             <div class="women-product-card">
+                <a href="PRODUCT.HTML?id=cloth49">
                 <img src="/IMAGES/WP4.png" alt="Women's Clothing">
                 <h4>CASUAL PANTS</h4>
                 <p>₹1,499</p>
+                </a>
             </div>
 
         </div>
@@ -329,6 +377,7 @@
                 <img src="/IMAGES/K1.png" alt="Baby Boys' Shoe">
                 <h4>NOSH RUNNER</h4>
                 <p>BOYS | ₹1,499</p>
+                </a>
             </div>
 
             <div class="kids-product-card">
@@ -336,6 +385,7 @@
                 <img src="/IMAGES/K2.png" alt="Baby Boys' Shoe">
                 <h4>NOSH STREET</h4>
                 <p>BOYS | ₹1,699</p>
+                </a>
             </div>
 
             <div class="kids-product-card">
@@ -343,6 +393,7 @@
                 <img src="/IMAGES/K3.png" alt="Baby Girls' Shoe">
                 <h4>NOSH PLAY</h4>
                 <p>GIRLS | ₹1,299</p>
+                </a>
             </div>
 
             <div class="kids-product-card">
@@ -350,6 +401,7 @@
                 <img src="/IMAGES/K4.png" alt="Baby Girls' Shoe">
                 <h4>NOSH SPORT</h4>
                 <p>GIRLS | ₹1,799</p>
+                </a>
             </div>
 
         </div>
@@ -366,27 +418,35 @@
         <div class="kids-product-grid">
 
             <div class="kids-product-card">
+                <a href="PRODUCT.HTML?id=cloth50">
                 <img src="/IMAGES/KP1.png" alt="Baby Boys' Clothing">
                 <h4>EVERYDAY TEE</h4>
                 <p>BOYS | ₹599</p>
+                </a>
             </div>
 
             <div class="kids-product-card">
+                <a href="PRODUCT.HTML?id=cloth51">
                 <img src="/IMAGES/KP2.png" alt="Baby Boys' Clothing">
                 <h4>MINI HOODIE</h4>
                 <p>BOYS | ₹999</p>
+                </a>
             </div>
 
             <div class="kids-product-card">
+                <a href="PRODUCT.HTML?id=cloth52">
                 <img src="/IMAGES/KP3.png" alt="Baby Girls' Clothing">
                 <h4>SPORTS SET</h4>
                 <p>GIRLS | ₹1,199</p>
+                </a>
             </div>
 
             <div class="kids-product-card">
+                <a href="PRODUCT.HTML?id=cloth53">  
                 <img src="/IMAGES/KP4.png" alt="Baby Girls' Clothing">
                 <h4>CASUAL JOGGERS</h4>
                 <p>GIRLS | ₹899</p>
+                </a>
             </div>
 
         </div>
@@ -436,10 +496,7 @@
 
 </footer>
 
-</body>
-
-</html>
-
+<script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 
 </body>
 </html>

@@ -11,6 +11,8 @@
 
     <link rel="stylesheet" href="CSS/STYLE.CSS">
     <link rel="stylesheet" href="CSS/ABOUT.CSS">
+
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 </head>
 <body>
 
@@ -27,7 +29,17 @@
                 </a>
 
             </div>
-
+            
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
 
@@ -79,7 +91,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -91,15 +103,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -109,95 +133,50 @@
 
     </nav>
 
-
-
-
 <main class="about-page">
 
-    <!-- INTRODUCTION -->
-    <section class="about-intro">
-
-        <p class="about-label">GET TO KNOW US</p>
-
-        <h1>WE ARE <span>NOSH.</span></h1>
-
-        <p>
-            More than just fashion. NOSH brings together
-            modern footwear and clothing for those who
-            value comfort, confidence and personal style.
-        </p>
-
+    <section class="about-hero">
+        <p>THE STORY OF NOSH</p>
+        <h1>ONE DESTINATION.<br>ENDLESS STYLE.</h1>
+        <span>SHOES. CLOTHING. PREMIUM QUALITY.</span>
     </section>
 
-
-    <!-- OUR STORY -->
     <section class="about-story">
 
         <div class="story-image">
-            <img src="/IMAGES/ABOUT1.png" alt="NOSH Brand Story">
+            <img src="/IMAGES/ABOUT1.png" alt="NOSH Fashion Collection">
         </div>
 
         <div class="story-content">
-
-            <p class="about-label">01 / OUR STORY</p>
-
-            <h2>STYLE THAT<br>MOVES WITH YOU.</h2>
+            <p class="about-label">WHO WE ARE</p>
+            <h2>WE MADE SHOPPING SIMPLE.</h2>
 
             <p>
-                NOSH is built around the idea that fashion
-                should be comfortable, expressive and made
-                for everyday life. From casual essentials
-                to statement styles, we bring you collections
-                that let you express yourself.
+                Finding the perfect look often means visiting
+                different websites for shoes and clothing.
+                We believed shopping could be easier.
             </p>
 
+            <p>
+                That's why NOSH brings both together in one
+                destination. Discover stylish shoes and clothing
+                with a focus on premium quality, modern designs,
+                and a better shopping experience.
+            </p>
+
+            <h3>ONE PLACE. COMPLETE STYLE.</h3>
         </div>
 
     </section>
 
-
-    <!-- OUR COLLECTION -->
-    <section class="about-collection">
-
-        <div class="collection-heading">
-
-            <p class="about-label">02 / OUR COLLECTION</p>
-
-            <h2>MADE FOR EVERY MOVE.</h2>
-
-            <p>Explore the world of NOSH.</p>
-
-        </div>
-
-        <div class="collection-images">
-
-            <div class="collection-item">
-                <img src="/IMAGES/ABOUT2.png" alt="NOSH Footwear">
-                <h3>FOOTWEAR</h3>
-            </div>
-
-            <div class="collection-item">
-                <img src="/IMAGES/ABOUT3.png" alt="NOSH Apparel">
-                <h3>APPAREL</h3>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CLOSING -->
-    <section class="about-closing">
-
-        <p>THIS IS NOSH</p>
-
-        <h2>YOUR STYLE.<br>YOUR IDENTITY.</h2>
-
-        <span>NOSH — FOREVER FAST.</span>
-
+    <section class="about-ending">
+        <h2>NOSH</h2>
+        <p>STYLE WITHOUT LIMITS. QUALITY WITHOUT COMPROMISE.</p>
+        <span>FOREVER FAST.</span>
     </section>
 
 </main>
+
 
     <!-- FOOTER -->
 <footer class="nosh-footer">
@@ -236,6 +215,7 @@
     </div>
 
 </footer>
-    
+<script src="JS/ACCOUNT-DROPDOWN.JS"></script>
+
 </body>
 </html>

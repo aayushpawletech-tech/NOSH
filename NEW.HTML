@@ -10,6 +10,8 @@
     <meta name="theme-color" content="#171717">
 
     <link rel="stylesheet" href="CSS/STYLE.CSS">
+
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 </head>
 <body>
     
@@ -26,6 +28,16 @@
                 </a>
             </div>
 
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
 
@@ -77,7 +89,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -89,15 +101,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -142,30 +166,37 @@
             <h3>NxSM Signature Sneakers</h3>
             <p>Streetwear Sneakers</p>
             <h4>₹3,499</h4>
+            </a>
         </div>
 
         <div class="DROP-CARD">
+            <a href="PRODUCT.HTML?id=cloth31">
             <span class="NEW-BADGE">NEW DROP</span>
             <img src="/IMAGES/NxSM Tshirt.png" alt="NxSM Oversized T-shirt">
             <h3>NxSM Oversized Tee</h3>
             <p>Graphic Streetwear</p>
             <h4>₹1,299</h4>
+            </a>
         </div>
 
         <div class="DROP-CARD">
+            <a href="PRODUCT.HTML?id=cloth32">
             <span class="NEW-BADGE">NEW DROP</span>
             <img src="/IMAGES/NxSM Hoodie.png" alt="NxSM Essential Hoodie">
             <h3>NxSM Essential Hoodie</h3>
             <p>Oversized Fit</p>
             <h4>₹2,499</h4>
+            </a>
         </div>
 
         <div class="DROP-CARD">
+            <a href="PRODUCT.HTML?id=cloth33">
             <span class="NEW-BADGE">NEW DROP</span>
             <img src="/IMAGES/NxSM Jeans.png" alt="NxSM Baggy Jeans">
             <h3>NxSM Baggy Denim</h3>
             <p>Relaxed Fit</p>
             <h4>₹2,199</h4>
+            </a>
         </div>
 
     </div>
@@ -205,6 +236,7 @@
     <div class="STREETWEAR-PRODUCTS">
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth34">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">NEW DROP</span>
                 <img src="/IMAGES/New Tee.png" alt="NOSH Oversized Graphic T-shirt">
@@ -213,9 +245,11 @@
             <h4>Core Graphic Tee</h4>
             <p class="PRODUCT-COLOR">Black / White</p>
             <h5>₹999</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth35">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">TRENDING</span>
                 <img src="/IMAGES/New loose Denim.png" alt="NOSH Baggy Denim Jeans">
@@ -224,9 +258,11 @@
             <h4>Loose Fit Denim</h4>
             <p class="PRODUCT-COLOR">Washed Blue</p>
             <h5>₹1,799</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth36">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">JUST IN</span>
                 <img src="/IMAGES/New graphiv tee.png" alt="NOSH Street Graphic T-shirt">
@@ -235,9 +271,11 @@
             <h4>Street Statement Tee</h4>
             <p class="PRODUCT-COLOR">Charcoal Grey</p>
             <h5>₹1,099</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth37">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">NEW DROP</span>
                 <img src="/IMAGES/New mid denim.png" alt="NOSH Black Baggy Jeans">
@@ -246,9 +284,11 @@
             <h4>Midnight Baggy Jeans</h4>
             <p class="PRODUCT-COLOR">Washed Black</p>
             <h5>₹1,899</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth38">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">BESTSELLER</span>
                 <img src="/IMAGES/New white tee.png" alt="NOSH White Oversized T-shirt">
@@ -257,9 +297,11 @@
             <h4>Essential White Tee</h4>
             <p class="PRODUCT-COLOR">Off White</p>
             <h5>₹899</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth39">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">TRENDING</span>
                 <img src="/IMAGES/New Grey Denium.png" alt="NOSH Grey Baggy Jeans">
@@ -268,9 +310,11 @@
             <h4>Urban Grey Denim</h4>
             <p class="PRODUCT-COLOR">Stone Grey</p>
             <h5>₹1,799</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth40">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">JUST IN</span>
                 <img src="/IMAGES/New blackTee.png" alt="NOSH Black Oversized T-shirt">
@@ -279,9 +323,11 @@
             <h4>After Hours Tee</h4>
             <p class="PRODUCT-COLOR">Jet Black</p>
             <h5>₹1,099</h5>
+            </a>
         </div>
 
         <div class="STREETWEAR-CARD">
+            <a href="PRODUCT.HTML?id=cloth41">
             <div class="STREETWEAR-IMAGE">
                 <span class="STREETWEAR-BADGE">NEW DROP</span>
                 <img src="/IMAGES/New Denium.png" alt="NOSH Blue Baggy Jeans">
@@ -290,6 +336,7 @@
             <h4>Classic Blue Denim</h4>
             <p class="PRODUCT-COLOR">Vintage Blue</p>
             <h5>₹1,699</h5>
+            </a>
         </div>
 
     </div>
@@ -330,6 +377,7 @@
 
 
 </main>
+<script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 
 </body>
 </html>

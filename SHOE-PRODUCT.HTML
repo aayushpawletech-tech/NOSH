@@ -11,6 +11,8 @@
 
     <link rel="stylesheet" href="CSS/STYLE.CSS">
     <link rel="stylesheet" href="/CSS/SHOES-PRODUCT.CSS">
+
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 </head>
 
 <body>
@@ -29,6 +31,16 @@
 
             </div>
 
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
 
@@ -80,7 +92,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -92,15 +104,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -197,14 +221,17 @@
 
 
                 <!-- ACTION BUTTONS -->
-                <div class="product-buttons">
+                    <div class="product-buttons">
 
-                    <button class="buy-now-btn">
-                        BUY NOW
-                    </button>
+                        <button class="add-to-cart-btn" type="button">
+                            ADD TO CART
+                        </button>
 
-                </div>
+                        <button class="buy-now-btn" type="button">
+                            BUY NOW
+                        </button>
 
+                    </div>
 
                 <!-- DELIVERY DETAILS -->
                 <div class="product-delivery">
@@ -260,9 +287,10 @@
 
 </footer>
 
-    <!-- JavaScript Files -->
     <script src="JS/PRODUCT.JS"></script>
     <script src="JS/SHOES-PRODUCT.JS"></script>
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
+
 
 </body>
 </html>

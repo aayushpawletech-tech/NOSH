@@ -12,6 +12,8 @@
     <link rel="stylesheet" href="CSS/STYLE.CSS">
     <link rel="stylesheet" href="CSS/MENU.CSS">
 
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
+
 </head>
 <body>
     
@@ -29,6 +31,16 @@
 
             </div>
 
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
 
@@ -80,7 +92,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -92,15 +104,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -375,51 +399,63 @@
         <div class="menu-product-grid">
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CT1.png" alt="NOSH Essential T-shirt"></a>
+                <a href="PRODUCT.HTML?id=cloth02">
+                <img src="/IMAGES/COLLECTION/CT1.png" alt="NOSH Essential T-shirt"></a>
                 <h3>NOSH ESSENTIAL</h3>
                 <p>Basic T-Shirt</p>
                 <h4>₹899</h4>
                 <span>★★★★☆ (4.2)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CT2.png" alt="NOSH Oversized T-shirt"></a>
+                <a href="PRODUCT.HTML?id=cloth03">
+                <img src="/IMAGES/COLLECTION/CT2.png" alt="NOSH Oversized T-shirt"></a>
                 <h3>NOSH OVERSIZED</h3>
                 <p>Oversized T-Shirt</p>
                 <h4>₹1,099</h4>
                 <span>★★★★☆ (4.5)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CT3.png" alt="NOSH Graphic T-shirt"></a>
+                <a href="PRODUCT.HTML?id=cloth04">
+                <img src="/IMAGES/COLLECTION/CT3.png" alt="NOSH Graphic T-shirt"></a>
                 <h3>NOSH GRAPHIC</h3>
                 <p>Printed T-Shirt</p>
                 <h4>₹1,199</h4>
                 <span>★★★★☆ (4.3)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CT4.png" alt="NOSH Active T-shirt"></a>
+                <a href="PRODUCT.HTML?id=cloth05">
+                <img src="/IMAGES/COLLECTION/CT4.png" alt="NOSH Active T-shirt"></a>
                 <h3>NOSH ACTIVE</h3>
                 <p>Sports T-Shirt</p>
                 <h4>₹999</h4>
                 <span>★★★★☆ (4.4)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CT5.png" alt="NOSH Essential Black T-shirt"></a>
+                <a href="PRODUCT.HTML?id=cloth06">
+                <img src="/IMAGES/COLLECTION/CT5.png" alt="NOSH Essential Black T-shirt"></a>
                 <h3>NOSH CORE</h3>
                 <p>Classic T-Shirt</p>
                 <h4>₹799</h4>
                 <span>★★★★☆ (4.1)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CT6.png" alt="NOSH Street T-shirt"></a>
+                <a href="PRODUCT.HTML?id=cloth07">
+                <img src="/IMAGES/COLLECTION/CT6.png" alt="NOSH Street T-shirt"></a>
                 <h3>NOSH STREET</h3>
                 <p>Streetwear T-Shirt</p>
                 <h4>₹1,299</h4>
                 <span>★★★★☆ (4.6)</span>
+                </a>
             </div>
 
         </div>
@@ -439,52 +475,64 @@
 
     <div class="menu-product-grid">
 
-        <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CI1.png" alt="NOSH Cotton Crew Neck T-shirt"></a>
+        <div class="menu-product-card">   
+            <a href="PRODUCT.HTML?id=cloth08">
+            <img src="/IMAGES/COLLECTION/CI1.png" alt="NOSH Cotton Crew Neck T-shirt"></a>
             <h3>NOSH COTTON</h3>
             <p>Cotton Crew Neck T-Shirt</p>
             <h4>₹799</h4>
             <span>★★★★☆ (4.2)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CI2.png" alt="NOSH Oversized T-shirt"></a>
+            <a href="PRODUCT.HTML?id=cloth09">
+            <img src="/IMAGES/COLLECTION/CI2.png" alt="NOSH Oversized T-shirt"></a>
             <h3>NOSH OVERSIZED</h3>
             <p>Relaxed Fit T-Shirt</p>
             <h4>₹1,099</h4>
             <span>★★★★☆ (4.5)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CI3.png" alt="NOSH Graphic Print T-shirt"></a>
+            <a href="PRODUCT.HTML?id=cloth10">
+            <img src="/IMAGES/COLLECTION/CI3.png" alt="NOSH Graphic Print T-shirt"></a>
             <h3>NOSH GRAPHIC</h3>
             <p>Graphic Print T-Shirt</p>
             <h4>₹1,299</h4>
             <span>★★★★☆ (4.3)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CI4.png" alt="NOSH Performance T-shirt"></a>
+            <a href="PRODUCT.HTML?id=cloth11">
+            <img src="/IMAGES/COLLECTION/CI4.png" alt="NOSH Performance T-shirt"></a>
             <h3>NOSH PERFORMANCE</h3>
             <p>Quick-Dry Sports T-Shirt</p>
             <h4>₹999</h4>
             <span>★★★★☆ (4.4)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CI5.png" alt="NOSH Polo T-shirt"></a>
+            <a href="PRODUCT.HTML?id=cloth12">
+            <img src="/IMAGES/COLLECTION/CI5.png" alt="NOSH Polo T-shirt"></a>
             <h3>NOSH POLO</h3>
             <p>Classic Polo T-Shirt</p>
             <h4>₹1,199</h4>
             <span>★★★★☆ (4.1)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CI6.png" alt="NOSH Streetwear T-shirt"></a>
+            <a href="PRODUCT.HTML?id=cloth13">
+            <img src="/IMAGES/COLLECTION/CI6.png" alt="NOSH Streetwear T-shirt"></a>
             <h3>NOSH STREET</h3>
             <p>Urban Streetwear T-Shirt</p>
             <h4>₹1,399</h4>
             <span>★★★★☆ (4.6)</span>
+            </a>
         </div>
 
     </div>
@@ -504,35 +552,43 @@
     <div class="menu-product-grid">
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CM1.png" alt="NOSH Rider Jacket"></a>
+            <a href="PRODUCT.HTML?id=cloth14">
+            <img src="/IMAGES/COLLECTION/CM1.png" alt="NOSH Rider Jacket"></a>
             <h3>NOSH RIDER</h3>
             <p>Classic Riding Jacket</p>
             <h4>₹2,999</h4>
             <span>★★★★☆ (4.5)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CM2.png" alt="NOSH Moto Hoodie"></a>
+            <a href="PRODUCT.HTML?id=cloth15">
+            <img src="/IMAGES/COLLECTION/CM2.png" alt="NOSH Moto Hoodie"></a>
             <h3>NOSH MOTO</h3>
             <p>Riding Hoodie</p>
             <h4>₹1,899</h4>
             <span>★★★★☆ (4.3)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CM3.png" alt="NOSH Racing Jersey"></a>
+            <a href="PRODUCT.HTML?id=cloth16">
+            <img src="/IMAGES/COLLECTION/CM3.png" alt="NOSH Racing Jersey"></a>
             <h3>NOSH RACING</h3>
             <p>Racing Jersey</p>
             <h4>₹1,499</h4>
             <span>★★★★☆ (4.4)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CM4.png" alt="NOSH Moto T-shirt"></a>
+            <a href="PRODUCT.HTML?id=cloth17">
+            <img src="/IMAGES/COLLECTION/CM4.png" alt="NOSH Moto T-shirt"></a>
             <h3>NOSH THROTTLE</h3>
             <p>Graphic Moto T-Shirt</p>
             <h4>₹1,099</h4>
             <span>★★★★☆ (4.2)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
@@ -542,14 +598,17 @@
             <p>Riding Cargo SHOES</p>
             <h4>₹2,199</h4>
             <span>★★★★☆ (4.1)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CM6.png" alt="NOSH Moto Sweatshirt"></a>
+            <a href="PRODUCT.HTML?id=cloth18">
+            <img src="/IMAGES/COLLECTION/CM6.png" alt="NOSH Moto Sweatshirt"></a>
             <h3>NOSH RPM</h3>
             <p>Motorsport Sweatshirt</p>
             <h4>₹1,799</h4>
             <span>★★★★☆ (4.6)</span>
+            </a>
         </div>
 
     </div>
@@ -569,51 +628,63 @@
     <div class="menu-product-grid">
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CE1.png" alt="NOSH Urban Hoodie"></a>
+            <a href="PRODUCT.HTML?id=cloth19">
+            <img src="/IMAGES/COLLECTION/CE1.png" alt="NOSH Urban Hoodie"></a>
             <h3>NOSH URBAN</h3>
             <p>Oversized Street Hoodie</p>
             <h4>₹1,899</h4>
             <span>★★★★☆ (4.5)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CE2.png" alt="NOSH Street Cargo"></a>
+            <a href="PRODUCT.HTML?id=cloth20">
+            <img src="/IMAGES/COLLECTION/CE2.png" alt="NOSH Street Cargo"></a>
             <h3>NOSH CARGO</h3>
             <p>Relaxed Fit Cargo Pants</p>
             <h4>₹1,699</h4>
             <span>★★★★☆ (4.4)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CE3.png" alt="NOSH Street Graphic Tee"></a>
+            <a href="PRODUCT.HTML?id=cloth21">
+            <img src="/IMAGES/COLLECTION/CE3.png" alt="NOSH Street Graphic Tee"></a>
             <h3>NOSH REBEL</h3>
             <p>Graphic Street T-Shirt</p>
             <h4>₹1,199</h4>
             <span>★★★★☆ (4.3)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CE4.png" alt="NOSH Street Jacket"></a>
+            <a href="PRODUCT.HTML?id=cloth22">
+            <img src="/IMAGES/COLLECTION/CE4.png" alt="NOSH Street Jacket"></a>
             <h3>NOSH LAYER</h3>
             <p>Urban Zip-Up Jacket</p>
             <h4>₹2,499</h4>
             <span>★★★★☆ (4.6)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CE5.png" alt="NOSH Street Sweatshirt"></a>
+            <a href="PRODUCT.HTML?id=cloth23">
+            <img src="/IMAGES/COLLECTION/CE5.png" alt="NOSH Street Sweatshirt"></a>
             <h3>NOSH CULT</h3>
             <p>Classic Street Sweatshirt</p>
             <h4>₹1,599</h4>
             <span>★★★★☆ (4.2)</span>
+            </a>
         </div>
 
         <div class="menu-product-card">
-            <a href="PRODUCT.HTML"><img src="/IMAGES/COLLECTION/CE6.png" alt="NOSH Street Joggers"></a>
+            <a href="PRODUCT.HTML?id=cloth24">
+            <img src="/IMAGES/COLLECTION/CE6.png" alt="NOSH Street Joggers"></a>
             <h3>NOSH DRIFT</h3>
             <p>Relaxed Fit Joggers</p>
             <h4>₹1,399</h4>
             <span>★★★★☆ (4.4)</span>
+            </a>
         </div>
 
     </div>
@@ -633,51 +704,63 @@
         <div class="menu-product-grid">
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="IMAGES/COLLECTION/CJ1.png" alt="NOSH Slim Fit Jeans"></a>
+                <a href="PRODUCT.HTML?id=cloth25">
+                <img src="IMAGES/COLLECTION/CJ1.png" alt="NOSH Slim Fit Jeans"></a>
                 <h3>NOSH DENIM</h3>
                 <p>Slim Fit Jeans</p>
                 <h4>₹1,799</h4>
                 <span>★★★★☆ (4.2)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="IMAGES/COLLECTION/CJ2.png" alt="NOSH Straight Fit Jeans"></a>
+                <a href="PRODUCT.HTML?id=cloth26">
+                <img src="IMAGES/COLLECTION/CJ2.png" alt="NOSH Straight Fit Jeans"></a>
                 <h3>NOSH STRAIGHT</h3>
                 <p>Straight Fit Jeans</p>
                 <h4>₹1,999</h4>
                 <span>★★★★☆ (4.4)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="IMAGES/COLLECTION/CJ3.png" alt="NOSH Relaxed Fit Jeans"></a>
+                <a href="PRODUCT.HTML?id=cloth27">
+                <img src="IMAGES/COLLECTION/CJ3.png" alt="NOSH Relaxed Fit Jeans"></a>
                 <h3>NOSH RELAXED</h3>
                 <p>Relaxed Fit Jeans</p>
                 <h4>₹2,199</h4>
                 <span>★★★★☆ (4.3)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="IMAGES/COLLECTION/CJ4.png" alt="NOSH Classic Jeans"></a>
+                <a href="PRODUCT.HTML?id=cloth28">
+                <img src="IMAGES/COLLECTION/CJ4.png" alt="NOSH Classic Jeans"></a>
                 <h3>NOSH CLASSIC</h3>
                 <p>Classic Denim</p>
                 <h4>₹1,899</h4>
                 <span>★★★★☆ (4.1)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="IMAGES/COLLECTION/CJ5.png" alt="NOSH Cargo Jeans"></a>
+                <a href="PRODUCT.HTML?id=cloth29">
+                <img src="IMAGES/COLLECTION/CJ5.png" alt="NOSH Cargo Jeans"></a>
                 <h3>NOSH CARGO</h3>
                 <p>Cargo Jeans</p>
                 <h4>₹2,299</h4>
                 <span>★★★★☆ (4.5)</span>
+                </a>
             </div>
 
             <div class="menu-product-card">
-                <a href="PRODUCT.HTML"><img src="IMAGES/COLLECTION/CJ6.png" alt="NOSH Wide Leg Jeans"></a>
+                <a href="PRODUCT.HTML?id=cloth30">
+                <img src="IMAGES/COLLECTION/CJ6.png" alt="NOSH Wide Leg Jeans"></a>
                 <h3>NOSH WIDE</h3>
                 <p>Wide Leg Jeans</p>
                 <h4>₹2,099</h4>
                 <span>★★★★☆ (4.6)</span>
+                </a>
             </div>
 
         </div>
@@ -724,6 +807,7 @@
     </div>
 
 </footer>
+<script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 
 </body>
 </html>

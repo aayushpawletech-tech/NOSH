@@ -11,6 +11,8 @@
 
     <link rel="stylesheet" href="CSS/STYLE.CSS">
 
+    <script src="JS/ACCOUNT-DROPDOWN.JS"></script>
+
 </head>
 <body>
      <!-- NAVBAR -->
@@ -27,6 +29,16 @@
 
             </div>
 
+            <!-- MOBILE MENU BUTTON -->
+             
+            <button class="mobile-menu-button" id="mobile-menu-button"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
             <!-- NAVBAR LINKS -->
             <ul class="navbar-menu">
 
@@ -78,7 +90,7 @@
                 <!-- Cart -->
                 <div class="navbar-action-item">
 
-                    <a href="MENU.HTML" class="icon-circle">
+                    <a href="CART.HTML" class="icon-circle">
                         <img
                             src="/IMAGES/cartIMG.png"
                             alt="Cart"
@@ -90,15 +102,27 @@
 
 
                 <!-- Profile -->
-                <div class="navbar-action-item">
+                <div class="navbar-action-item account-dropdown">
 
-                    <a href="LOGIN.HTML" class="icon-circle">
+                    <button class="icon-circle account-button" id="account-button" type="button">
                         <img
                             src="/IMAGES/accIMG.png"
-                            alt="Profile"
+                            alt="Account"
                             class="navbar-icon"
                         >
-                    </a>
+                    </button>
+
+                    <div class="account-dropdown-menu" id="account-dropdown-menu">
+
+                        <a href="MY-ORDERS.HTML">MY ORDERS</a>
+
+                        <a href="WISHLIST.HTML">MY WISHLIST</a>
+
+                        <a href="CART.HTML">MY CART</a>
+
+                        <button type="button" id="logout-button">LOGOUT</button>
+
+                    </div>
 
                 </div>
 
@@ -140,6 +164,7 @@
                 <a href="SHOE-PRODUCT.HTML?id=shoe42">
                 <span class="discount-tag">-30%</span>
                 <img src="/IMAGES/SALE1.png" alt="NOSH sneakers">
+                </a>
             </div>
             <p class="sale-category">FOOTWEAR</p>
             <h3>Everyday Sneakers</h3>
@@ -151,11 +176,13 @@
 
         <article class="sale-card">
             <div class="sale-image">
+                <a href="PRODUCT.HTML?id=cloth57">
                 <span class="discount-tag">-25%</span>
                 <img src="/IMAGES/SALE2.png" alt="NOSH oversized T-shirt">
+                </a>
             </div>
             <p class="sale-category">STREETWEAR</p>
-            <h3>Oversized Essential Tee</h3>
+            <h3>BLACKHOLE TEE</h3>
             <div class="sale-prices">
                 <span class="old-price">₹999</span>
                 <span class="new-price">₹749</span>
@@ -164,8 +191,10 @@
 
         <article class="sale-card">
             <div class="sale-image">
+                <a href="PRODUCT.HTML?id=cloth58">
                 <span class="discount-tag">-20%</span>
                 <img src="/IMAGES/SALE3.png" alt="NOSH hoodie">
+                </a>
             </div>
             <p class="sale-category">SPORTSWEAR</p>
             <h3>Essential Hoodie</h3>
@@ -177,8 +206,10 @@
 
         <article class="sale-card">
             <div class="sale-image">
+                <a href="PRODUCT.HTML?id=cloth59">
                 <span class="discount-tag">-35%</span>
-                <img src="IMAGES/SALE4.png" alt="NOSH baggy jeans">
+                <img src="/IMAGES/SALE4.png" alt="NOSH baggy jeans">
+                </a>
             </div>
             <p class="sale-category">DENIM</p>
             <h3>Relaxed Baggy Jeans</h3>
@@ -199,6 +230,7 @@
     </section>
 
 </main>
+<script src="JS/ACCOUNT-DROPDOWN.JS"></script>
 
 </body>
 </html>
